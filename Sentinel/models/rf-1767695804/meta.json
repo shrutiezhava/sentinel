@@ -1,0 +1,10 @@
+{
+  "model_type": "randomforest",
+  "version_id": "rf-1767695804",
+  "timestamp": "2026-01-06T10:37:18.419421",
+  "artifact": "model.joblib",
+  "n_features": 30,
+  "metrics": {
+    "val_acc": 0.9993
+  }
+}

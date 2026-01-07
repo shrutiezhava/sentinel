@@ -1,0 +1,10 @@
+{
+  "model_type": "mlp",
+  "version_id": "mlp-1767695838",
+  "timestamp": "2026-01-06T10:37:30.150464",
+  "artifact": "model.pt",
+  "n_features": 30,
+  "metrics": {
+    "val_acc": 0.9997
+  }
+}

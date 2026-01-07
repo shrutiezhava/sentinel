@@ -1,0 +1,10 @@
+{
+  "model_type": "logreg",
+  "version_id": "logreg-1767695804",
+  "timestamp": "2026-01-06T10:36:44.979651",
+  "artifact": "model.joblib",
+  "n_features": 30,
+  "metrics": {
+    "val_acc": 1.0
+  }
+}
